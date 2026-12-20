@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pranav Prabhulal Sonawane | Developer Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="navbar">
+    <a href="#home" class="logo">PS<span>.</span></a>
+
+    <nav id="navMenu">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">☰</button>
+</header>
+
+
+<!-- HOME -->
+
+<section class="hero section" id="home">
+
+    <div class="hero-content">
+
+        <p class="eyebrow">HELLO, WORLD! I'M</p>
+
+        <h1>Pranav Prabhulal<br><span>Sonawane.</span></h1>
+
+        <h2>Python Developer | BCA Student | Cloud Enthusiast</h2>
+
+        <p class="hero-description">
+            I build practical digital solutions using Python,
+            web technologies and AI-driven computer vision.
+            Passionate about learning, creating and solving real-world problems.
+        </p>
+
+       <div class="hero-buttons">
+    <a href="#projects" class="btn primary-btn">Explore My Work ↗</a>
+    <a href="#contact" class="btn secondary-btn">Let's Connect</a>
+    <a href="assets/Pranav_Resume.pdf"
+       download="Pranav_Resume.pdf"
+       class="btn primary-btn">
+       Download Resume ↓
+    </a>
+</div>
+
+        <div class="social-links">
+            <a href="https://github.com/Techpranav09" target="_blank">GitHub ↗</a>
+            <a href="https://linkedin.com/in/pranav-sonawane-1b17492b9" target="_blank">LinkedIn ↗</a>
+        </div>
+
+    </div>
+
+    <div class="hero-image-area">
+
+        <div class="photo-frame">
+            <img src="./assets/Portfolio_photo.PNG"
+                 alt="Pranav Sonawane"
+                 onerror="this.style.display='none'; document.getElementById('photoFallback').style.display='grid';">
+
+            <div class="photo-fallback" id="photoFallback">PS</div>
+        </div>
+
+        <div class="floating-card">
+            <span>☁</span>
+            AWS Certified
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- THEME SELECTOR -->
+
+<section class="theme-section">
+    
+
+    <div class="theme-buttons">
+        <button class="theme-btn" data-theme="burgundy" aria-label="Burgundy theme" title="Burgundy & Cream"></button>
+        <button class="theme-btn" data-theme="sage" aria-label="Sage theme" title="Sage & Green"></button>
+        <button class="theme-btn" data-theme="cyber" aria-label="Cyber theme" title="Cyberpunk"></button>
+        <button class="theme-btn" data-theme="plum" aria-label="Plum theme" title="Plum & Gold"></button>
+    </div>
+</section>
+
+
+<!-- ABOUT -->
+
+<section class="section about-section" id="about">
+
+    <div class="section-heading">
+        <p class="eyebrow">GET TO KNOW ME</p>
+        <h2>About <span>Me</span></h2>
+    </div>
+
+    <div class="about-grid">
+
+        <div class="about-text">
+            <p>
+                I'm Pranav Prabhulal Sonawane, a Bachelor of Computer
+                Applications student currently pursuing my fifth semester.
+            </p>
+
+            <p>
+                My interests include Python development, full-stack web
+                development, cloud computing and artificial intelligence.
+                I enjoy transforming ideas into useful applications.
+            </p>
+
+            <p>
+                I'm also an AWS Certified Cloud Practitioner and continuously
+                improving my technical and problem-solving skills.
+            </p>
+
+            <button class="text-btn" id="aboutMoreBtn">
+                Read More +
+            </button>
+
+            <div class="extra-about" id="extraAbout">
+                <p>
+                    I believe in learning by building. My projects include
+                    a Citizen Document Management System and HastaTalk,
+                    an ongoing sign language translation project.
+                </p>
+
+                <p>
+                    My goal is to grow as a developer and contribute to
+                    meaningful technology projects.
+                </p>
+            </div>
+        </div>
+
+        <div class="stats-grid">
+
+            <div class="stat-card">
+                <h3>9.18</h3>
+                <p>First Year CGPA</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>9.02</h3>
+                <p>Second Year CGPA</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>02</h3>
+                <p>Featured Projects</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>AWS</h3>
+                <p>Certified Cloud Practitioner</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SKILLS -->
+
+<section class="section skills-section" id="skills">
+
+    <div class="section-heading">
+        <p class="eyebrow">WHAT I WORK WITH</p>
+        <h2>Technical <span>Skills</span></h2>
+    </div>
+
+    <div class="skill-tabs">
+
+        <button class="skill-tab active" data-category="programming">
+            Programming
+        </button>
+
+        <button class="skill-tab" data-category="web">
+            Web Development
+        </button>
+
+        <button class="skill-tab" data-category="frameworks">
+            Frameworks
+        </button>
+
+        <button class="skill-tab" data-category="database">
+            Database
+        </button>
+
+        <button class="skill-tab" data-category="tools">
+            Tools & AI
+        </button>
+
+    </div>
+
+    <div class="skills-display" id="skillsDisplay"></div>
+
+</section>
+
+
+<!-- PROJECTS -->
+
+<section class="section projects-section" id="projects">
+
+    <div class="section-heading">
+        <p class="eyebrow">WHAT I'VE BUILT</p>
+        <h2>Featured <span>Projects</span></h2>
+        <p class="section-subtitle">
+            A selection of projects where I turn ideas into working solutions.
+        </p>
+    </div>
+
+    <div class="projects-grid">
+
+        <article class="project-card">
+
+            <div class="project-visual visual-one">
+                <span>01</span>
+                <div>📄</div>
+            </div>
+
+            <div class="project-info">
+                <p class="project-type">WEB APPLICATION</p>
+
+                <h3>Citizen Document System</h3>
+
+                <p>
+                    A centralized web portal for managing government
+                    documents and handling document update requests.
+                </p>
+
+                <div class="tech-tags">
+                    <span>Python</span>
+                    <span>Django</span>
+                    <span>SQLite</span>
+                </div>
+
+                <button class="details-btn" data-project="citizen">
+                    View Details ↗
+                </button>
+            </div>
+
+        </article>
+
+
+        <article class="project-card">
+
+            <div class="project-visual visual-two">
+                <span>02</span>
+                <div>🤟</div>
+            </div>
+
+            <div class="project-info">
+                <p class="project-type">AI / COMPUTER VISION</p>
+
+                <h3>HastaTalk</h3>
+
+                <p>
+                    A sign language translation project that uses
+                    computer vision and hand tracking to recognize gestures.
+                </p>
+
+                <div class="tech-tags">
+                    <span>Python</span>
+                    <span>OpenCV</span>
+                    <span>MediaPipe</span>
+                </div>
+
+                <button class="details-btn" data-project="hastatalks">
+                    View Details ↗
+                </button>
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- PROJECT MODAL -->
+
+<div class="modal" id="projectModal">
+
+    <div class="modal-content">
+
+        <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+
+        <p class="eyebrow">PROJECT DETAILS</p>
+
+        <h2 id="modalTitle"></h2>
+
+        <p id="modalDescription"></p>
+
+        <h3>Key Features</h3>
+
+        <ul id="modalFeatures"></ul>
+
+        <h3>Technologies</h3>
+
+        <div class="tech-tags" id="modalTech"></div>
+
+        <p class="project-status" id="modalStatus"></p>
+
+    </div>
+
+</div>
+
+
+<!-- EDUCATION -->
+
+<section class="section education-section" id="education">
+
+    <div class="section-heading">
+        <p class="eyebrow">MY BACKGROUND</p>
+        <h2>Education & <span>Certifications</span></h2>
+    </div>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+            <span class="timeline-dot"></span>
+            <p class="timeline-date">2024 – 2027</p>
+            <h3>Bachelor of Computer Applications</h3>
+            <p>Systel IMR College, KBC NMU</p>
+            <p>Dhule, Maharashtra</p>
+            <strong>Second Year CGPA: 9.02</strong>
+        </div>
+
+        <div class="timeline-item">
+            <span class="timeline-dot"></span>
+            <p class="timeline-date">2023 – 2024</p>
+            <h3>Higher Secondary Certificate</h3>
+            <p>J.R. City Junior College, Dhule</p>
+            <strong>46.83%</strong>
+        </div>
+
+        <div class="timeline-item">
+            <span class="timeline-dot"></span>
+            <p class="timeline-date">2022</p>
+            <h3>Secondary School Certificate</h3>
+            <p>Canossa Convent School, Dhule</p>
+            <strong>70.20%</strong>
+        </div>
+
+    </div>
+
+
+    <!-- CERTIFICATIONS -->
+
+    <div class="certification-grid">
+
+        <!-- AWS CERTIFICATION -->
+
+        <div class="cert-card"
+             role="button"
+             tabindex="0"
+             onclick="window.open('assets/aws-cloud-practitioner.pdf', '_blank')"
+             onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();window.open('assets/certificates/aws-cloud-practitioner.pdf','_blank')}">
+
+            <span>☁️</span>
+
+            <h3>AWS Certified Cloud Practitioner</h3>
+
+            <p>CLF-C02</p>
+
+            <a href="https://www.credly.com/users/pranav-sonawane.b27bb4f5"
+               target="_blank"
+               rel="noopener noreferrer"
+               onclick="event.stopPropagation()">
+                Verify Certificate ↗
+            </a>
+
+        </div>
+
+
+        <!-- DELOITTE DATA ANALYTICS -->
+
+        <div class="cert-card"
+             role="button"
+             tabindex="0"
+             onclick="window.open('assets/deloitte-data-analytics.pdf', '_blank')"
+             onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();window.open('assets/certificates/deloitte-data-analytics.pdf','_blank')}">
+
+            <span>📊</span>
+
+            <h3>Deloitte Data Analytics</h3>
+
+            <p>Job Simulation</p>
+
+            <a href="https://www.theforage.com/completion-certificates/9PBTqmSxAf6zZTseP/io9DzWKe3PTsiS6GG_9PBTqmSxAf6zZTseP_cERCtAAC2dZ5JtkhF_1785830821412_completion_certificate.pdf?raw=1"
+               target="_blank"
+               rel="noopener noreferrer"
+               onclick="event.stopPropagation()">
+                Verify Certificate ↗
+            </a>
+
+        </div>
+
+
+        <!-- DELOITTE CYBER SECURITY -->
+
+        <div class="cert-card"
+             role="button"
+             tabindex="0"
+             onclick="window.open('assets/deloitte-cyber-security.pdf', '_blank')"
+             onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();window.open('assets/certificates/deloitte-cyber-security.pdf','_blank')}">
+
+            <span>🔐</span>
+
+            <h3>Deloitte Cyber Security</h3>
+
+            <p>Job Simulation</p>
+
+            <a href="https://www.theforage.com/completion-certificates/9PBTqmSxAf6zZTseP/E9pA6qsdbeyEkp3ti_9PBTqmSxAf6zZTseP_cERCtAAC2dZ5JtkhF_1786432133209_completion_certificate.pdf?raw=1"
+               target="_blank"
+               rel="noopener noreferrer"
+               onclick="event.stopPropagation()">
+                Verify Certificate ↗
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="section contact-section" id="contact">
+
+    <div class="section-heading">
+        <p class="eyebrow">LET'S CONNECT</p>
+        <h2>Have a project in <span>mind?</span></h2>
+        <p class="section-subtitle">
+            I'm open to opportunities, internships and collaborations.
+        </p>
+    </div>
+
+    <div class="contact-grid">
+
+        <a href="mailto:sonawanepranav.cs@email.com" class="contact-card">
+            <span>✉</span>
+            <h3>Email Me</h3>
+            <p>sonawanepranav.cs@email.com</p>
+        </a>
+
+        <a href="tel:+918390208057" class="contact-card">
+            <span>☎</span>
+            <h3>Call Me</h3>
+            <p>+91 8390208057</p>
+        </a>
+
+        <a href="https://linkedin.com/in/pranav-sonawane-1b17492b9"
+           target="_blank" class="contact-card">
+            <span>in</span>
+            <h3>LinkedIn</h3>
+            <p>Connect professionally ↗</p>
+        </a>
+
+        <a href="https://github.com/Techpranav09"
+           target="_blank" class="contact-card">
+            <span>⌘</span>
+            <h3>GitHub</h3>
+            <p>Explore my code ↗</p>
+        </a>
+
+    </div>
+
+</section>
+
+
+<footer>
+    <a href="#home" class="logo">PS<span>.</span></a>
+
+    <p>Designed & built by Pranav Prabhulal Sonawane</p>
+
+    <p>© <span id="year"></span> All rights reserved.</p>
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
