@@ -14,8 +14,14 @@
 
 <body>
 
+<!-- NAVIGATION -->
+
 <header class="navbar">
-    <a href="#home" class="logo">PS<span>.</span></a>
+
+    <a href="#home" class="logo" id="navLogo">
+        <span class="logo-short">PS.</span>
+        <span class="logo-full">Pranav Sonawane</span>
+    </a>
 
     <nav id="navMenu">
         <a href="#home">Home</a>
@@ -26,7 +32,17 @@
         <a href="#contact">Contact</a>
     </nav>
 
-    <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">☰</button>
+    <div class="nav-actions">
+
+        <button class="theme-toggle" id="themeToggle" type="button">
+            <span class="theme-icon">🌙</span>
+            <span class="theme-label">Dark</span>
+        </button>
+
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">☰</button>
+
+    </div>
+
 </header>
 
 
@@ -48,31 +64,42 @@
             Passionate about learning, creating and solving real-world problems.
         </p>
 
-       <div class="hero-buttons">
-    <a href="#projects" class="btn primary-btn">Explore My Work ↗</a>
-    <a href="#contact" class="btn secondary-btn">Let's Connect</a>
-    <a href="assets/Pranav_Resume.pdf"
-       download="Pranav_Resume.pdf"
-       class="btn primary-btn">
-       Download Resume ↓
-    </a>
-</div>
+        <div class="hero-buttons">
+
+            <a href="#projects" class="btn primary-btn">
+                Explore My Work ↗
+            </a>
+
+            <a href="#contact" class="btn secondary-btn">
+                Let's Connect
+            </a>
+
+            <a href="assets/Pranav_Resume.pdf"
+               download="Pranav_Resume.pdf"
+               class="btn primary-btn">
+                Download Resume ↓
+            </a>
+
+        </div>
 
         <div class="social-links">
-            <a href="https://github.com/Techpranav09" target="_blank">GitHub ↗</a>
-            <a href="https://linkedin.com/in/pranav-sonawane-1b17492b9" target="_blank">LinkedIn ↗</a>
+            <a href="https://github.com/Techpranav09" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a href="https://linkedin.com/in/pranav-sonawane-1b17492b9" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
         </div>
 
     </div>
 
+
     <div class="hero-image-area">
 
         <div class="photo-frame">
+
             <img src="./assets/Portfolio_photo.PNG"
                  alt="Pranav Sonawane"
                  onerror="this.style.display='none'; document.getElementById('photoFallback').style.display='grid';">
 
             <div class="photo-fallback" id="photoFallback">PS</div>
+
         </div>
 
         <div class="floating-card">
@@ -82,20 +109,6 @@
 
     </div>
 
-</section>
-
-
-<!-- THEME SELECTOR -->
-
-<section class="theme-section">
-    
-
-    <div class="theme-buttons">
-        <button class="theme-btn" data-theme="burgundy" aria-label="Burgundy theme" title="Burgundy & Cream"></button>
-        <button class="theme-btn" data-theme="sage" aria-label="Sage theme" title="Sage & Green"></button>
-        <button class="theme-btn" data-theme="cyber" aria-label="Cyber theme" title="Cyberpunk"></button>
-        <button class="theme-btn" data-theme="plum" aria-label="Plum theme" title="Plum & Gold"></button>
-    </div>
 </section>
 
 
@@ -111,6 +124,7 @@
     <div class="about-grid">
 
         <div class="about-text">
+
             <p>
                 I'm Pranav Prabhulal Sonawane, a Bachelor of Computer
                 Applications student currently pursuing my fifth semester.
@@ -132,6 +146,7 @@
             </button>
 
             <div class="extra-about" id="extraAbout">
+
                 <p>
                     I believe in learning by building. My projects include
                     a Citizen Document Management System and HastaTalk,
@@ -142,8 +157,11 @@
                     My goal is to grow as a developer and contribute to
                     meaningful technology projects.
                 </p>
+
             </div>
+
         </div>
+
 
         <div class="stats-grid">
 
@@ -185,25 +203,15 @@
 
     <div class="skill-tabs">
 
-        <button class="skill-tab active" data-category="programming">
-            Programming
-        </button>
+        <button class="skill-tab active" data-category="programming">Programming</button>
 
-        <button class="skill-tab" data-category="web">
-            Web Development
-        </button>
+        <button class="skill-tab" data-category="web">Web Development</button>
 
-        <button class="skill-tab" data-category="frameworks">
-            Frameworks
-        </button>
+        <button class="skill-tab" data-category="frameworks">Frameworks</button>
 
-        <button class="skill-tab" data-category="database">
-            Database
-        </button>
+        <button class="skill-tab" data-category="database">Database</button>
 
-        <button class="skill-tab" data-category="tools">
-            Tools & AI
-        </button>
+        <button class="skill-tab" data-category="tools">Tools & AI</button>
 
     </div>
 
@@ -217,14 +225,22 @@
 <section class="section projects-section" id="projects">
 
     <div class="section-heading">
+
         <p class="eyebrow">WHAT I'VE BUILT</p>
+
         <h2>Featured <span>Projects</span></h2>
+
         <p class="section-subtitle">
             A selection of projects where I turn ideas into working solutions.
         </p>
+
     </div>
 
+
     <div class="projects-grid">
+
+
+        <!-- CITIZEN DOCUMENT SYSTEM -->
 
         <article class="project-card">
 
@@ -234,6 +250,7 @@
             </div>
 
             <div class="project-info">
+
                 <p class="project-type">WEB APPLICATION</p>
 
                 <h3>Citizen Document System</h3>
@@ -252,10 +269,13 @@
                 <button class="details-btn" data-project="citizen">
                     View Details ↗
                 </button>
+
             </div>
 
         </article>
 
+
+        <!-- HASTATALK -->
 
         <article class="project-card">
 
@@ -265,6 +285,7 @@
             </div>
 
             <div class="project-info">
+
                 <p class="project-type">AI / COMPUTER VISION</p>
 
                 <h3>HastaTalk</h3>
@@ -283,6 +304,44 @@
                 <button class="details-btn" data-project="hastatalks">
                     View Details ↗
                 </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- CYBERSHIELD LAB -->
+
+        <article class="project-card">
+
+            <div class="project-visual visual-three">
+                <span>03</span>
+                <div>🛡️</div>
+            </div>
+
+            <div class="project-info">
+
+                <p class="project-type">CYBERSECURITY / AWARENESS</p>
+
+                <h3>CyberShield Lab</h3>
+
+                <p>
+                    An interactive cybersecurity awareness platform where users
+                    learn to recognize phishing attempts, check password strength
+                    and identify suspicious URLs through mini challenges.
+                </p>
+
+                <div class="tech-tags">
+                    <span>Python</span>
+                    <span>Django</span>
+                    <span>React</span>
+                    <span>MySQL</span>
+                </div>
+
+                <button class="details-btn" data-project="cybershield">
+                    View Details ↗
+                </button>
+
             </div>
 
         </article>
@@ -316,6 +375,15 @@
 
         <p class="project-status" id="modalStatus"></p>
 
+        <a class="project-link-btn"
+           id="modalProjectLink"
+           href="#"
+           target="_blank"
+           rel="noopener noreferrer"
+           hidden>
+            Visit CyberShield Lab ↗
+        </a>
+
     </div>
 
 </div>
@@ -330,31 +398,53 @@
         <h2>Education & <span>Certifications</span></h2>
     </div>
 
+
     <div class="timeline">
 
         <div class="timeline-item">
+
             <span class="timeline-dot"></span>
+
             <p class="timeline-date">2024 – 2027</p>
+
             <h3>Bachelor of Computer Applications</h3>
+
             <p>Systel IMR College, KBC NMU</p>
+
             <p>Dhule, Maharashtra</p>
+
             <strong>Second Year CGPA: 9.02</strong>
+
         </div>
 
+
         <div class="timeline-item">
+
             <span class="timeline-dot"></span>
+
             <p class="timeline-date">2023 – 2024</p>
+
             <h3>Higher Secondary Certificate</h3>
+
             <p>J.R. City Junior College, Dhule</p>
+
             <strong>46.83%</strong>
+
         </div>
 
+
         <div class="timeline-item">
+
             <span class="timeline-dot"></span>
+
             <p class="timeline-date">2022</p>
+
             <h3>Secondary School Certificate</h3>
+
             <p>Canossa Convent School, Dhule</p>
+
             <strong>70.20%</strong>
+
         </div>
 
     </div>
@@ -364,13 +454,12 @@
 
     <div class="certification-grid">
 
-        <!-- AWS CERTIFICATION -->
 
         <div class="cert-card"
              role="button"
              tabindex="0"
              onclick="window.open('assets/aws-cloud-practitioner.pdf', '_blank')"
-             onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();window.open('assets/certificates/aws-cloud-practitioner.pdf','_blank')}">
+             onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();window.open('assets/aws-cloud-practitioner.pdf','_blank')}">
 
             <span>☁️</span>
 
@@ -388,13 +477,11 @@
         </div>
 
 
-        <!-- DELOITTE DATA ANALYTICS -->
-
         <div class="cert-card"
              role="button"
              tabindex="0"
              onclick="window.open('assets/deloitte-data-analytics.pdf', '_blank')"
-             onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();window.open('assets/certificates/deloitte-data-analytics.pdf','_blank')}">
+             onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();window.open('assets/deloitte-data-analytics.pdf','_blank')}">
 
             <span>📊</span>
 
@@ -412,13 +499,11 @@
         </div>
 
 
-        <!-- DELOITTE CYBER SECURITY -->
-
         <div class="cert-card"
              role="button"
              tabindex="0"
              onclick="window.open('assets/deloitte-cyber-security.pdf', '_blank')"
-             onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();window.open('assets/certificates/deloitte-cyber-security.pdf','_blank')}">
+             onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();window.open('assets/deloitte-cyber-security.pdf','_blank')}">
 
             <span>🔐</span>
 
@@ -426,7 +511,7 @@
 
             <p>Job Simulation</p>
 
-            <a href="https://www.theforage.com/completion-certificates/9PBTqmSxAf6zZTseP/E9pA6qsdbeyEkp3ti_9PBTqmSxAf6zZTseP_cERCtAAC2dZ5JtkhF_1786432133209_completion_certificate.pdf?raw=1"
+            <a href="https://www.theforage.com/"
                target="_blank"
                rel="noopener noreferrer"
                onclick="event.stopPropagation()">
@@ -445,39 +530,67 @@
 <section class="section contact-section" id="contact">
 
     <div class="section-heading">
+
         <p class="eyebrow">LET'S CONNECT</p>
+
         <h2>Have a project in <span>mind?</span></h2>
+
         <p class="section-subtitle">
             I'm open to opportunities, internships and collaborations.
         </p>
+
     </div>
+
 
     <div class="contact-grid">
 
         <a href="mailto:sonawanepranav.cs@email.com" class="contact-card">
+
             <span>✉</span>
+
             <h3>Email Me</h3>
+
             <p>sonawanepranav.cs@email.com</p>
+
         </a>
+
 
         <a href="tel:+918390208057" class="contact-card">
+
             <span>☎</span>
+
             <h3>Call Me</h3>
+
             <p>+91 8390208057</p>
+
         </a>
+
 
         <a href="https://linkedin.com/in/pranav-sonawane-1b17492b9"
-           target="_blank" class="contact-card">
+           target="_blank"
+           rel="noopener noreferrer"
+           class="contact-card">
+
             <span>in</span>
+
             <h3>LinkedIn</h3>
+
             <p>Connect professionally ↗</p>
+
         </a>
 
+
         <a href="https://github.com/Techpranav09"
-           target="_blank" class="contact-card">
+           target="_blank"
+           rel="noopener noreferrer"
+           class="contact-card">
+
             <span>⌘</span>
+
             <h3>GitHub</h3>
+
             <p>Explore my code ↗</p>
+
         </a>
 
     </div>
@@ -485,12 +598,18 @@
 </section>
 
 
+<!-- FOOTER -->
+
 <footer>
-    <a href="#home" class="logo">PS<span>.</span></a>
+
+    <a href="#home" class="logo footer-logo">
+        Pranav Sonawane
+    </a>
 
     <p>Designed & built by Pranav Prabhulal Sonawane</p>
 
     <p>© <span id="year"></span> All rights reserved.</p>
+
 </footer>
 
 
