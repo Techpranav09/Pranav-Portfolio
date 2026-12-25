@@ -968,3 +968,603 @@ footer {
     }
 
 }
+
+
+/* =====================================================
+   PREMIUM UNSLOP UPGRADE
+   Sage Green + Cream Glassmorphism
+   Existing HTML and JavaScript preserved
+===================================================== */
+
+/* 1. PREMIUM DESIGN TOKENS */
+
+:root {
+    --glass: rgba(244, 245, 233, 0.68);
+    --glass-strong: rgba(244, 245, 233, 0.88);
+    --glass-border: rgba(120, 149, 117, 0.22);
+    --premium-shadow:
+        0 20px 60px rgba(54, 83, 57, 0.10);
+    --soft-shadow:
+        0 8px 28px rgba(54, 83, 57, 0.08);
+    --radius-lg: 24px;
+    --radius-md: 17px;
+}
+
+:root[data-theme="dark"] {
+    --glass: rgba(30, 45, 37, 0.72);
+    --glass-strong: rgba(38, 55, 46, 0.92);
+    --glass-border: rgba(145, 170, 141, 0.20);
+    --premium-shadow:
+        0 20px 60px rgba(0, 0, 0, 0.24);
+    --soft-shadow:
+        0 8px 28px rgba(0, 0, 0, 0.18);
+}
+
+/* 2. GLOBAL REFINEMENT */
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    overflow-x: hidden;
+    background:
+        radial-gradient(
+            ellipse at 10% 5%,
+            rgba(120, 149, 117, 0.12),
+            transparent 35%
+        ),
+        radial-gradient(
+            ellipse at 90% 35%,
+            rgba(178, 189, 140, 0.12),
+            transparent 35%
+        ),
+        var(--bg);
+    letter-spacing: -0.15px;
+}
+
+::selection {
+    background: var(--primary);
+    color: #fff;
+}
+
+a, button {
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* 3. PREMIUM NAVBAR */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    padding: 17px 8%;
+    background: var(--glass);
+    backdrop-filter: blur(22px) saturate(150%);
+    -webkit-backdrop-filter: blur(22px) saturate(150%);
+    border-bottom: 1px solid var(--glass-border);
+    box-shadow: var(--soft-shadow);
+}
+
+.logo {
+    letter-spacing: -1px;
+}
+
+.navbar nav {
+    gap: 22px;
+}
+
+.navbar nav a {
+    position: relative;
+    padding: 8px 0;
+    transition: color .25s ease;
+}
+
+.navbar nav a::after {
+    content: "";
+    position: absolute;
+    bottom: 2px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--primary);
+    border-radius: 10px;
+    transition: width .3s ease;
+}
+
+.navbar nav a:hover::after {
+    width: 100%;
+}
+
+.theme-toggle {
+    border-radius: 50px;
+    background: var(--glass-strong);
+    backdrop-filter: blur(12px);
+    box-shadow: var(--soft-shadow);
+}
+
+/* 4. SECTION SPACING */
+
+.section {
+    padding: 115px 10%;
+}
+
+.section-heading {
+    margin-bottom: 55px;
+}
+
+.eyebrow {
+    letter-spacing: 4px;
+    font-size: 11px;
+}
+
+.section-heading h2 {
+    letter-spacing: -1.8px;
+    line-height: 1.12;
+}
+
+.section-subtitle {
+    max-width: 650px;
+}
+
+/* 5. HERO SECTION */
+
+.hero {
+    min-height: 690px;
+    gap: 75px;
+    position: relative;
+}
+
+.hero h1 {
+    letter-spacing: -4px;
+    line-height: 1.02;
+}
+
+.hero h2 {
+    font-weight: 600;
+    line-height: 1.6;
+}
+
+.hero-description {
+    font-size: 15px;
+    line-height: 2;
+}
+
+.btn {
+    padding: 15px 25px;
+    border-radius: 50px;
+    border: 1px solid var(--glass-border);
+    transition:
+        transform .3s ease,
+        box-shadow .3s ease,
+        background .3s ease;
+}
+
+.primary-btn {
+    background: linear-gradient(
+        135deg,
+        #789575,
+        #58785B
+    );
+    box-shadow: 0 8px 22px rgba(78, 109, 82, .22);
+}
+
+.secondary-btn {
+    background: var(--glass);
+    backdrop-filter: blur(12px);
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--premium-shadow);
+}
+
+.social-links {
+    gap: 28px;
+}
+
+.social-links a {
+    transition: color .25s ease;
+}
+
+.social-links a:hover {
+    color: var(--primary);
+}
+
+/* 6. PROFILE IMAGE */
+
+.photo-frame {
+    width: min(360px, 100%);
+    border: 5px solid var(--glass-strong);
+    border-radius: 190px 190px 28px 28px;
+    box-shadow:
+        0 30px 65px rgba(54, 83, 57, .18),
+        0 0 0 1px var(--glass-border);
+    transition: transform .45s ease, box-shadow .45s ease;
+}
+
+.photo-frame:hover {
+    transform: translateY(-8px) rotate(1deg);
+    box-shadow: var(--premium-shadow);
+}
+
+.floating-card {
+    background: var(--glass-strong);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid var(--glass-border);
+    border-radius: 18px;
+    box-shadow: var(--premium-shadow);
+    padding: 17px 23px;
+    animation: floatPremium 5s ease-in-out infinite;
+}
+
+@keyframes floatPremium {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-9px); }
+}
+
+/* 7. ABOUT AND STATISTICS */
+
+.about-grid {
+    gap: 75px;
+    align-items: center;
+}
+
+.about-text p {
+    font-size: 15px;
+    line-height: 2.1;
+}
+
+.stat-card {
+    position: relative;
+    overflow: hidden;
+    background: var(--glass);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius-md);
+    padding: 30px 25px;
+    box-shadow: var(--soft-shadow);
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.stat-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(
+        90deg,
+        var(--primary),
+        var(--accent),
+        transparent
+    );
+}
+
+.stat-card:hover {
+    transform: translateY(-7px);
+    box-shadow: var(--premium-shadow);
+}
+
+.stat-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+}
+
+/* 8. SKILLS SECTION */
+
+.skills-section,
+.contact-section {
+    background: transparent;
+    position: relative;
+}
+
+.skills-section::before,
+.contact-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: var(--glass);
+    border-top: 1px solid var(--glass-border);
+    border-bottom: 1px solid var(--glass-border);
+    z-index: -1;
+}
+
+.skill-tabs {
+    gap: 14px;
+}
+
+.skill-tab {
+    padding: 13px 22px;
+    border-radius: 50px;
+    background: var(--glass);
+    backdrop-filter: blur(12px);
+    border-color: var(--glass-border);
+    transition: all .3s ease;
+}
+
+.skill-tab:hover {
+    transform: translateY(-3px);
+}
+
+.skill-tab.active {
+    box-shadow: 0 8px 20px rgba(78, 109, 82, .20);
+}
+
+.skills-display {
+    gap: 20px;
+}
+
+.skill-card {
+    background: var(--glass);
+    backdrop-filter: blur(15px);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius-md);
+    padding: 30px;
+    box-shadow: var(--soft-shadow);
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-7px);
+    box-shadow: var(--premium-shadow);
+}
+
+.skill-card span {
+    display: inline-grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    background: rgba(120, 149, 117, .14);
+}
+
+.skill-card h3 {
+    font-size: 16px;
+}
+
+/* 9. PROJECT CARDS */
+
+.projects-grid {
+    gap: 30px;
+}
+
+.project-card {
+    background: var(--glass);
+    backdrop-filter: blur(18px);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--soft-shadow);
+    transition:
+        transform .35s ease,
+        box-shadow .35s ease,
+        border-color .35s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-9px);
+    box-shadow: var(--premium-shadow);
+    border-color: var(--primary);
+}
+
+.project-visual {
+    height: 225px;
+    overflow: hidden;
+}
+
+.project-visual div {
+    transition: transform .4s ease;
+}
+
+.project-card:hover .project-visual div {
+    transform: scale(1.13) rotate(-5deg);
+}
+
+.project-info {
+    padding: 34px;
+}
+
+.project-info h3 {
+    letter-spacing: -.5px;
+    line-height: 1.3;
+}
+
+.tech-tags span {
+    border: 1px solid var(--glass-border);
+    border-radius: 50px;
+    background: var(--glass);
+    padding: 8px 13px;
+}
+
+/* 10. PROJECT MODAL */
+
+.modal {
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    background: rgba(15, 25, 18, .65);
+}
+
+.modal-content {
+    border: 1px solid var(--glass-border);
+    border-radius: 25px;
+    box-shadow: 0 30px 100px rgba(0, 0, 0, .25);
+}
+
+/* 11. EDUCATION TIMELINE */
+
+.timeline {
+    border-left: 2px solid var(--glass-border);
+}
+
+.timeline-item {
+    padding: 25px 28px;
+    margin-bottom: 22px;
+    background: var(--glass);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius-md);
+    box-shadow: var(--soft-shadow);
+    transition: transform .3s ease;
+}
+
+.timeline-item:hover {
+    transform: translateX(7px);
+}
+
+.timeline-dot {
+    left: -37px;
+    box-shadow: 0 0 0 6px var(--bg);
+}
+
+/* 12. CERTIFICATIONS */
+
+.certification-grid {
+    gap: 22px;
+}
+
+.cert-card {
+    background: var(--glass);
+    backdrop-filter: blur(15px);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius-md);
+    padding: 28px;
+    box-shadow: var(--soft-shadow);
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.cert-card:hover {
+    transform: translateY(-7px);
+    box-shadow: var(--premium-shadow);
+}
+
+/* 13. CONTACT CARDS */
+
+.contact-grid {
+    gap: 20px;
+}
+
+.contact-card {
+    background: var(--glass);
+    backdrop-filter: blur(16px);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius-md);
+    padding: 30px;
+    box-shadow: var(--soft-shadow);
+}
+
+.contact-card:hover {
+    transform: translateY(-7px);
+    box-shadow: var(--premium-shadow);
+}
+
+/* 14. FOOTER */
+
+footer {
+    padding-top: 45px;
+    padding-bottom: 45px;
+    border-top: 1px solid var(--glass-border);
+}
+
+/* 15. ACCESSIBILITY */
+
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid var(--primary);
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+    }
+}
+
+/* 16. TABLET REFINEMENT */
+
+@media (max-width: 1100px) {
+    .hero {
+        gap: 40px;
+    }
+
+    .about-grid {
+        gap: 40px;
+    }
+
+    .section {
+        padding-left: 7%;
+        padding-right: 7%;
+    }
+}
+
+/* 17. MOBILE REFINEMENT */
+
+@media (max-width: 850px) {
+    .section {
+        padding-top: 85px;
+        padding-bottom: 85px;
+    }
+
+    .hero {
+        min-height: auto;
+        padding-top: 75px;
+    }
+
+    .hero h1 {
+        letter-spacing: -2px;
+    }
+
+    .photo-frame {
+        max-width: 320px;
+    }
+
+    .floating-card {
+        left: 0;
+    }
+
+    .about-grid {
+        gap: 35px;
+    }
+
+    .timeline-item {
+        padding: 22px;
+    }
+}
+
+@media (max-width: 550px) {
+    .section {
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+
+    .hero h1 {
+        font-size: clamp(43px, 12vw, 58px);
+    }
+
+    .hero-buttons {
+        gap: 12px;
+    }
+
+    .btn {
+        padding: 13px 18px;
+    }
+
+    .stat-card {
+        padding: 22px 17px;
+    }
+
+    .project-info {
+        padding: 25px;
+    }
+
+    .floating-card {
+        font-size: 11px;
+        padding: 13px 15px;
+    }
+}
